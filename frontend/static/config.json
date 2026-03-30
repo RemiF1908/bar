@@ -1,0 +1,6 @@
+{
+  "api": "https://apibar.remiferrato.fr",
+  "apiws": "ws://apibar.remiferrato.fr",
+  "local_api": "http://192.168.0.5:8080",
+  "local_token": "ouioui"
+}
